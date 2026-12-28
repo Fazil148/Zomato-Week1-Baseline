@@ -1,0 +1,22 @@
+
+ZOMATO – WEEK 1 BASELINE ASSESSMENT
+
+Domain: AI & Data Intelligence
+Challenge: Zomato / Eternal Technology
+
+Total Questions: 5
+Correct Answers: 4
+Incorrect Answers: 1
+Score: 80%
+
+Topics Assessed:
+1. Python introduction
+2. Assignment operator
+3. Data types
+4. Conditional statements
+5. Data literacy
+
+Area to Improve:
+Difference between assignment (=) and comparison (==).
+
+Status: Initial baseline assessment completed.
